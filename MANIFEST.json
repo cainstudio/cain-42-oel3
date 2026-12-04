@@ -1,0 +1,29 @@
+{
+ "schema": "cain42.study.manifest.v1",
+ "study": "oel3",
+ "files": {
+  "OEL3_ENGINE_FREEZE.json": "86568abf0c23eae24185c434e73f96624c70a6ac4ac04f3224915723507094e7",
+  "fresh_entries.json": "67ec1f40b5f5a202275767123c84aee1a8f8ab6e78e86977adc9d60b8ac8973e",
+  "verify_oel3_offline.py": "e75e25dae285cd44bcf469f6b2c0a45f13956b517d463122a4dfe8ac08fa4da0",
+  "OEL3_PREREGISTRATION.json": "c27a40a60647ea5c1a30db3356b9cbdec377eef073a66fad2c808cd1ab385cb5",
+  "VERIFICATION_RESULTS.json": "4e56ce5ebae53d7f5b1afc2ba125ae8d9924ae656b1058a7e7c3fb2e74fe8eaf",
+  "OEL3_RUN_REPORT.json": "ee2bd2465adcec4707e1079d5f494fbd60b512d3ceee1e046969e6c3603dcb3a",
+  "repro_job.json": "27ab998d00963941b23c9cd8d22e80d37645d1a6bfb407ea84f8da29cc1964c6",
+  "OEL3_LIMITATIONS.md": "47b139514a06e620fbf0240cb11aa07daf87615b8fedffa97c7b796280b80559",
+  "SALTS.commitment.json": "f94c9da7c58fd1ee82f7c7ff875181502e5dd4536cbcea2f59f5c39b8b58df90",
+  "SALTS.revealed.json": "8173b1fb763947cf8e673ea9d61b3fdbed657589916e900a64a0fd56a5870236",
+  "SALTS.private.json": "8173b1fb763947cf8e673ea9d61b3fdbed657589916e900a64a0fd56a5870236",
+  "OEL3_FINAL_REPORT.md": "8f92a9c985c39835681ac77131f9a80f07db0d354db5386c4f11050f13daa9f3",
+  "bundle/OEL3_ENGINE_FREEZE.json": "86568abf0c23eae24185c434e73f96624c70a6ac4ac04f3224915723507094e7",
+  "bundle/verify_oel3_offline.py": "e75e25dae285cd44bcf469f6b2c0a45f13956b517d463122a4dfe8ac08fa4da0",
+  "bundle/OEL3_PREREGISTRATION.json": "c27a40a60647ea5c1a30db3356b9cbdec377eef073a66fad2c808cd1ab385cb5",
+  "bundle/OEL3_RUN_REPORT.json": "ee2bd2465adcec4707e1079d5f494fbd60b512d3ceee1e046969e6c3603dcb3a",
+  "bundle/OEL3_LIMITATIONS.md": "47b139514a06e620fbf0240cb11aa07daf87615b8fedffa97c7b796280b80559",
+  "bundle/MANIFEST.json": "34ebda7fa572dcb5bc5aa72e6ff8752650ab5c537372ee7eea63f03a536c12f3",
+  "bundle/SALTS.revealed.json": "8173b1fb763947cf8e673ea9d61b3fdbed657589916e900a64a0fd56a5870236",
+  "bundle/MERKLE_ROOT.txt": "40e8adeb6bce7c6bc64c42e6e5a980f94b8fac469513c2d3f1c9bdc62db212e7",
+  "bundle/OEL3_FINAL_REPORT.md": "8f92a9c985c39835681ac77131f9a80f07db0d354db5386c4f11050f13daa9f3",
+  "bundle/entries/fresh.json": "67ec1f40b5f5a202275767123c84aee1a8f8ab6e78e86977adc9d60b8ac8973e"
+ },
+ "count": 22
+}

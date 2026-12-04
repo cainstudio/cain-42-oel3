@@ -1,0 +1,16 @@
+{
+ "checks": 35,
+ "failed": 0,
+ "raw": "{\n \"checks\": 35,\n \"failed\": 0,\n \"failures\": [],\n \"verdict\": \"INVENTED_MACRO_NOT_SUPPORTED\",\n \"hypotheses\": {\n  \"H1\": false,\n  \"H2\": true,\n  \"H3\": true,\n  \"H4\": true,\n  \"H5\": true,\n  \"H6\": true\n }\n}\n",
+ "returncode": 0,
+ "failures": [],
+ "verdict": "INVENTED_MACRO_NOT_SUPPORTED",
+ "hypotheses": {
+  "H1": false,
+  "H2": true,
+  "H3": true,
+  "H4": true,
+  "H5": true,
+  "H6": true
+ }
+}
